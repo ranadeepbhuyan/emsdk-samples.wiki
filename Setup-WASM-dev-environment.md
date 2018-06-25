@@ -1,4 +1,4 @@
-## Exercise 1: Set the ** thing up
+### Set the thing up
 
 ####  Get the emsdk repo
 git clone https://github.com/juj/emsdk.git
