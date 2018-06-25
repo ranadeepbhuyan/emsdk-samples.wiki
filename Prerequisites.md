@@ -3,11 +3,11 @@
 1. In XCode | Preferences | Downloads, install Command Line Tools.
 2. https://nodejs.org/en/
 3. https://cmake.org/download/
-4. https://kripken.github.io/emscripten-site/docs/site/glossary.html#term-python  (2.7.12 + or 3)
+4. https://kripken.github.io/emscripten-site/docs/site/glossary.html#term-python
 
 ### Validate your environment
 
-Check for Python
+Check for Python (2.7.12 + or 3+)
 python --version
 
 Check for node.js on Linux
