@@ -7,27 +7,27 @@
 
 ### Validate your environment
 
-# Check for Python
+Check for Python
 python --version
 
-# Check for node.js on Linux
+Check for node.js on Linux
 nodejs --version
 
-# Check for node.js on Windows
+Check for node.js on Windows
 node --version
 
-# Check for node.js on Mac OS X
+Check for node.js on Mac OS X
 node -v
 
-# Check for git
+Check for git
 git --version
 
-# Check for Java
+Check for Java
 java -version
 
-# Check for gcc / g++
+Check for gcc / g++
 gcc --version
 g++
 
-# Check for cmake
+Check for cmake
 cmake
