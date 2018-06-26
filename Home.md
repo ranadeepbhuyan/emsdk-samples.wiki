@@ -1,3 +1,5 @@
+# Introduction to Web assembly
+
 ### What it is?
 WebAssembly or wasm is a new portable size and load-time-efficient format suitable for compilation to the web browsers. WebAssembly Leverages the underlying native hardware, such as PE and memory to scale efficiently. We will learn about Web Assembly which is a bytecode specification for writing performant, browser agnostic web components. It is a new cross-browser, portable assembly and binary format for web application. We will cover how to take native code in C/C++ build it to the Web Assembly format, and then call it directly from JavaScript on any webpage. The two main benefits that this brings are a sizable performance increase for data-heavy applications, as well as opening the browser up to other languages. 
 
