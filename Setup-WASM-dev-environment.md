@@ -1,16 +1,16 @@
 ### Set the thing up
 
 ####  Get the emsdk repo
-git clone https://github.com/juj/emsdk.git
+`git clone https://github.com/juj/emsdk.git`
 
 ####  Enter that directory
-cd emsdk
+`cd emsdk`
 
 ####  Fetch the latest registry of available tools.
-./emsdk update
+`./emsdk update`
 
 ####  Download and install the latest SDK tools.
-./emsdk install latest
+`./emsdk install latest`
 
 (This step will take some time)
 
