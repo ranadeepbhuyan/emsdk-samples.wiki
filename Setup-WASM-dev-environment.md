@@ -11,6 +11,7 @@ cd emsdk
 
 ####  Download and install the latest SDK tools.
 ./emsdk install latest
+
 (This step will take some time)
 
 [common error ‘broken pipe’: copy  errored files to zips  for broken pine and run install command again]
