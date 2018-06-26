@@ -9,3 +9,4 @@ There are two main benefits WebAssembly provides:
 1. The kind of binary format being considered for WebAssembly can be natively decoded much faster than JavaScript can be parsed (experiments show more than 20× faster). On mobile, large compiled codes can easily take 20–40 seconds just to parse, so native decoding (especially when combined with other techniques like streaming for better-than-gzip compression) is critical to providing a good cold-load user experience.
 
 2. By avoiding the simultaneous asm.js constraints of AOT-compilability and good performance even on engines without specific asm.js optimizations, a new standard makes it much easier to add the features 🦄 required to reach native levels of performance.
+![Courtesy: websight](https://raw.githubusercontent.com/ranadeepbhuyan/emsdk-samples/master/template/websight.gif)
