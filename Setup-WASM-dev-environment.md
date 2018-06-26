@@ -17,12 +17,12 @@
 [common error ‘broken pipe’: copy  errored files to zips  for broken pine and run install command again]
 
 ####  Make the "latest" SDK "active" for the current user. (writes ~/.emscripten file)
-./emsdk activate latest
+`./emsdk activate latest`
 
 ####  Activate PATH and other environment variables in the current terminal
-source ./emsdk_env.sh
-Check ex:1
+`source ./emsdk_env.sh
+Check ex:1`
 
 If things goes well, the below command will work.
 
-emcc -v
+`emcc -v`
