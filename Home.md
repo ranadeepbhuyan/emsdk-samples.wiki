@@ -19,6 +19,8 @@ There are two main benefits WebAssembly provides:
 ### Compiling
 ![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.23.01%20PM.png)
 
+![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-28%20at%2010.45.53%20AM.png)
+
 ### Target state
 ![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.32%20PM.png)
 
