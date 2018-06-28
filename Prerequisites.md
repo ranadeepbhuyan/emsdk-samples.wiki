@@ -2,7 +2,7 @@
 
 1. In XCode | Preferences | Downloads, install Command Line Tools.
 2. https://nodejs.org/en/
-3. https://cmake.org/download/
+3. https://cmake.org/download/  (Or brew install cmake)
 4. https://kripken.github.io/emscripten-site/docs/site/glossary.html#term-python
 
 ### Validate your environment
