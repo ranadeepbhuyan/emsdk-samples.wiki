@@ -10,3 +10,16 @@ There are two main benefits WebAssembly provides:
 
 2. By avoiding the simultaneous asm.js constraints of AOT-compilability and good performance even on engines without specific asm.js optimizations, a new standard makes it much easier to add the features 🦄 required to reach native levels of performance.
 ![Courtesy: websight](https://raw.githubusercontent.com/ranadeepbhuyan/emsdk-samples/master/template/websight.gif)
+
+### Currently 
+https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.40%20PM.png
+
+https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.51%20PM.png
+
+### Compiling
+https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.23.01%20PM.png
+
+### Target state
+![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.32%20PM.png)
+
+https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%208.34.30%20PM.png
