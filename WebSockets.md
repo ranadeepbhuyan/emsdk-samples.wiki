@@ -20,4 +20,6 @@ url
 The URL to which to connect; this should be the URL to which the WebSocket server will respond.
 protocols Optional
 Either a single protocol string or an array of protocol strings. These strings are used to indicate sub-protocols, so that a single server can implement multiple WebSocket sub-protocols (for example, you might want one server to be able to handle different types of interactions depending on the specified protocol). If you don't specify a protocol string, an empty string is assumed.
-The constructor can throw exceptions:
+
+
+https://github.com/websockets/ws#api-docs
