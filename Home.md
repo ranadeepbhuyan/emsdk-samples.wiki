@@ -12,14 +12,14 @@ There are two main benefits WebAssembly provides:
 ![Courtesy: websight](https://raw.githubusercontent.com/ranadeepbhuyan/emsdk-samples/master/template/websight.gif)
 
 ### Currently 
-https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.40%20PM.png
+![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.40%20PM.png)
 
-https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.51%20PM.png
+![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.51%20PM.png)
 
 ### Compiling
-https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.23.01%20PM.png
+![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.23.01%20PM.png)
 
 ### Target state
 ![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%2010.22.32%20PM.png)
 
-https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%208.34.30%20PM.png
+![](https://github.com/ranadeepbhuyan/emsdk-samples/blob/master/template/Screen%20Shot%202018-06-08%20at%208.34.30%20PM.png)
